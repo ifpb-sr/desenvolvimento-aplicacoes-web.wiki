@@ -1,3 +1,18 @@
+# Atividades
+## Atividades do Backend
+
+1. Criar rotas da estória
+2. Criar models da estória
+3. Implementar as funções da view com as regras de negócio
+4. Criar as migrations que alteram o banco de dados
+
+## Atividades do Frontend
+
+1. Pegar com o backend as rotas da estória
+2. Criar as páginas da estória
+3. Verificar o tratamento dos erros
+
+
 # Vídeos
 - [Como criar ambiente virtual com virtualenv?](https://youtu.be/1ja1xCBJezs)
 - [Como ativar e desativar ambiente virtual com virtualenv?](https://youtu.be/MueslnccqjA)
