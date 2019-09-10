@@ -2,6 +2,7 @@
 
 - [Aprendendo Python](https://www.youtube.com/playlist?list=PLTnAY6TvPRKIstWCVlpGUphC38F_Sf_z7) (playlist)
 - [Curso do Flask (Desenvolvimento Web)](https://www.youtube.com/playlist?list=PLTnAY6TvPRKIsiKuZ3p9NXRSheYLfopEO)
+- [Git para iniciantes](https://www.youtube.com/playlist?list=PLInBAd9OZCzzHBJjLFZzRl6DgUmOeG3H0)
 
 # Páginas
 
