@@ -15,6 +15,11 @@ Alguns alunos indicaram que não sabiam o que era para ser feito. Essa página f
 2. Criar as páginas da estória
 3. Verificar o tratamento dos erros
 
+## Todos
+
+- Gerência do projeto
+- Postar e responder dúvidas
+- Demais atividades
 
 # Vídeos
 - [Como criar ambiente virtual com virtualenv?](https://youtu.be/1ja1xCBJezs)
