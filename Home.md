@@ -1,6 +1,6 @@
 # Atribuições com base no papel
 
-Alguns alunos indicaram que não sabiam o que era para ser feito. Essa página foi criada para facilitar a comunicação, segue abaixo o que é para ser feito com base nas funções:
+Alguns alunos indicaram que não sabiam o que era para ser feito. Essa página foi criada para facilitar a comunicação, segue abaixo as atribuições de cada papel:
 
 ## Atividades do Backend
 
