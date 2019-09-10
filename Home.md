@@ -5,4 +5,5 @@
 
 # Páginas
 
-- [Criando formulários no flask](https://hackersandslackers.com/guide-to-building-forms-in-flask/)
+- [Formulários com wtf no flask(crash course|inglês)](https://wtforms.readthedocs.io/en/stable/crash_course.html)
+- [Criando formulários sem wtf flask (inglês)](https://hackersandslackers.com/guide-to-building-forms-in-flask/)
