@@ -1,0 +1,7 @@
+Informações úteis
+
+## python
+
+**Playlist**: [Aprendendo Python](https://www.youtube.com/playlist?list=PLTnAY6TvPRKIstWCVlpGUphC38F_Sf_z7)
+
+- [Como criar ambiente virtual com virtualenv?]()
