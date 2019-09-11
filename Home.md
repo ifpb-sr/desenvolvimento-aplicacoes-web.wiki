@@ -5,6 +5,6 @@
 - [Git para iniciantes](https://www.youtube.com/playlist?list=PLInBAd9OZCzzHBJjLFZzRl6DgUmOeG3H0)
 
 # Páginas
-
-- [Formulários com wtf no flask(crash course|inglês)](https://wtforms.readthedocs.io/en/stable/crash_course.html)
+- [flask-wtf (formulários|inglês)](https://flask-wtf.readthedocs.io/en/stable/)
+- [Formulários com wtf(crash course|inglês)](https://wtforms.readthedocs.io/en/stable/crash_course.html)
 - [Criando formulários sem wtf flask (inglês)](https://hackersandslackers.com/guide-to-building-forms-in-flask/)
