@@ -8,4 +8,4 @@
 - [flask-wtf (formulários|inglês)](https://flask-wtf.readthedocs.io/en/stable/)
 - [Formulários com wtf(crash course|inglês)](https://wtforms.readthedocs.io/en/stable/crash_course.html)
 - [Criando formulários sem wtf flask (inglês)](https://hackersandslackers.com/guide-to-building-forms-in-flask/)
-- [O que é CSRF nos formulários?](http://www.redesegura.com.br/2012/03/serie-ataques-os-ataques-cross-site-request-forgery-csrf/)
+- [O que é CSRF nos formulários? Como funciona essa proteção de ataque?](http://www.redesegura.com.br/2012/03/serie-ataques-os-ataques-cross-site-request-forgery-csrf/)
